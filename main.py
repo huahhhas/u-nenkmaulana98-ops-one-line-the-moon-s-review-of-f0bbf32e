@@ -10,7 +10,7 @@ import os
 
 LINE = (
     "I pull your tides, watch your lights blink on, and after four "
-    "billion years the loudest thing down there still stares back at me."
+    "billion years the loudest tenants down there still stare back at me."
 )
 
 
