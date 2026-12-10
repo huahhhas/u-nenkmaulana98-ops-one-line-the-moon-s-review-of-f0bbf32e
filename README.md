@@ -8,7 +8,7 @@ A make.fun bounty entry. The program writes one line (at most 140
 characters) in the voice of the Moon, reviewing Earth after watching it
 for four billion years, to `/output/entry.txt`.
 
-> I pull your tides, watch your lights blink on, and after four billion years the loudest thing down there still stares back at me.
+> I pull your tides, watch your lights blink on, and after four billion years the loudest tenants down there still stare back at me.
 
 ## Run
 
