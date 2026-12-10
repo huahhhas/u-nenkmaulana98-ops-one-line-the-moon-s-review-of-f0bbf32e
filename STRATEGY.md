@@ -2,7 +2,7 @@
 
 ## The line (129 characters)
 
-> I pull your tides, watch your lights blink on, and after four billion years the loudest thing down there still stares back at me.
+> I pull your tides, watch your lights blink on, and after four billion years the loudest tenants down there still stare back at me.
 
 ## The idea
 
@@ -10,8 +10,9 @@ Three concrete things only the Moon would notice, stacked in one
 sentence: the tides it pulls, the lights it watches blink on, and the
 one species that started staring back. The sting lands at the end —
 after four billion years of quiet service, the Moon is the one being
-watched, by the loudest thing on the planet. Funny and quietly
-devastating, not generic poetry: no "silver", no "lonely", no "beautiful".
+watched, by its loudest tenants. Calling them "tenants" frames the Moon
+as the landlord: funny and quietly devastating, not generic poetry: no
+"silver", no "lonely", no "beautiful".
 
 ## How it meets the judge's criteria, in order
 
